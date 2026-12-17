@@ -1,0 +1,4 @@
+Lumen running at http://localhost:8000
+  AI provider : NONE — click the status pill in the app to connect one
+  Web search  : DuckDuckGo + Wikipedia (no key needed)
+  Storage     : C:\Users\HP\CodeGPT\chatbot\data
